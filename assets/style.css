@@ -1,0 +1,5 @@
+body{font-family:Arial;background:#f4f6f8}
+.container{width:400px;margin:30px auto}
+.box{background:#fff;padding:20px;margin-bottom:20px;border-radius:8px}
+input,select,button{width:100%;padding:8px;margin:6px 0}
+button{background:#007bff;color:#fff;border:none}
